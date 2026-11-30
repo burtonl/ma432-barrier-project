@@ -1,0 +1,28 @@
+{
+  "parameters": {
+    "paths": 20000,
+    "steps_per_year": [
+      252,
+      1008,
+      2520
+    ],
+    "volatilities": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "horizon": 8.0,
+    "seed": 4322026,
+    "initial": 100.0,
+    "stop": 90.0,
+    "target": 110.0,
+    "output": "/Users/burtonlu/Desktop/Code/Python/MA43200 Group Project/ma432_barrier_project/results"
+  },
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "rng": "numpy default_rng / PCG64",
+  "seed_rule": "base + grid_index * number_of_volatilities + volatility_index",
+  "sample_seed": 4322126,
+  "data": "Synthetic model simulations, not historical backtesting"
+}
